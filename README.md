@@ -90,7 +90,7 @@ A full-stack application that helps companies design and visualize process workf
 
 3. **Install dependencies**
    ```bash
-   pip install -r requirements.txt
+   pip install -r backend/requirements.txt
    ```
 
 4. **Set up environment variables**
